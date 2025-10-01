@@ -60,7 +60,7 @@
                                     <p class="invalid-feedback">{{ $message }}</p>
                                  @enderror
                             </div>
-                            <div class="col-md-6 ">
+                            {{-- <div class="col-md-6 ">
                                 <label>Category : </label>
                                 @if($cat->count() > 0)
                                     @foreach($cat as $row)
@@ -72,7 +72,7 @@
                                   @error('category')
                                     <p class="invalid-feedback">{{ $message }}</p>
                                  @enderror
-                            </div>
+                            </div> --}}
                         </div>
                         <div class="row mt-2">
                             <div class="col-md-6 ">
